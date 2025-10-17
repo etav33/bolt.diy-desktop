@@ -1,0 +1,15 @@
+{
+  "items": [
+    {"name":"Hospiten Bavaro","lat":18.5677,"lng":-68.3687,"phone":"+1-809-686-1414","address":"Punta Cana"},
+    {"name":"Hospital IMG Punta Cana","lat":18.6667,"lng":-68.4333,"phone":"+1-809-285-6116","address":"Bavaro"},
+    {"name":"Centro Medico Punta Cana","lat":18.5820,"lng":-68.4040,"phone":"809-552-1506","address":"Punta Cana"},
+    {"name":"CEDIMAT","lat":18.4761,"lng":-69.9590,"phone":"809-565-9989","address":"Santo Domingo"},
+    {"name":"Clinica Abreu","lat":18.4745,"lng":-69.9126,"phone":"809-688-4411","address":"Santo Domingo"},
+    {"name":"Bournigal Medical Center","lat":19.7950,"lng":-70.6880,"phone":"809-586-2519","address":"Puerto Plata"},
+    {"name":"Hospital Dr. Jose Gregorio Hernandez","lat":19.7890,"lng":-70.6940,"phone":"809-586-1166","address":"Puerto Plata"},
+    {"name":"Hospital Dr. Alberto Gautreaux","lat":19.2053,"lng":-69.3369,"phone":"N/A","address":"Samana"},
+    {"name":"International Clinic Las Terrenas","lat":19.3120,"lng":-69.5400,"phone":"809-240-5554","address":"Las Terrenas"},
+    {"name":"Hospital Jaime Mota","lat":18.2120,"lng":-71.1020,"phone":"809-524-2478","address":"Barahona"},
+    {"name":"Hospital Municipal Jarabacoa","lat":19.1179,"lng":-70.6404,"phone":"809-574-2222","address":"Jarabacoa"}
+  ]
+}
