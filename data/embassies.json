@@ -1,0 +1,8 @@
+{
+  "items": [
+    {"country":"United States","address":"Av. República de Colombia #57, Arroyo Hondo","phone":"+1-809-567-7775","url":"https://do.usembassy.gov/"},
+    {"country":"Canada","address":"Av. Winston Churchill 1099, Torre Acropolis, Piso 18","phone":"+1-809-262-3100","url":"https://www.canadainternational.gc.ca/dominican_republic-republique_dominicaine/"},
+    {"country":"United Kingdom","address":"Av. Winston Churchill 1099, Torre Citigroup, Acropolis, Floor 18","phone":"+1-809-472-7111","url":"https://www.gov.uk/world/organisations/british-embassy-santo-domingo"},
+    {"country":"Spain","address":"Av. Tiradentes #53, Ensanche Naco","phone":"+1-809-535-6500","url":"https://www.exteriores.gob.es/Embajadas/santodomingo"}
+  ]
+}

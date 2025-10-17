@@ -1,0 +1,32 @@
+{
+  "regions": [
+    {"name":"Punta Cana/East","entries":[
+      {"type":"Hospital","name":"Hospiten Bavaro","phone":"+1-809-686-1414","notes":"Near airport, 24/7"},
+      {"type":"Hospital","name":"Hospital IMG Punta Cana","phone":"+1-809-285-6116","notes":"Bavaro area"},
+      {"type":"Hospital","name":"Centro Medico Punta Cana","phone":"809-552-1506","notes":"24/7"},
+      {"type":"Police","name":"Tourist Police (POLITUR)","phone":"809-686-8227","notes":"Stations in Bavaro"}
+    ]},
+    {"name":"Santo Domingo","entries":[
+      {"type":"Hospital","name":"CEDIMAT","phone":"809-565-9989","notes":"Major private"},
+      {"type":"Hospital","name":"Clínica Abreu","phone":"809-688-4411","notes":"Central"},
+      {"type":"Police","name":"National Police","phone":"809-682-3151","notes":"Multiple stations"}
+    ]},
+    {"name":"Puerto Plata/North","entries":[
+      {"type":"Hospital","name":"Bournigal Medical Center","phone":"809-586-2519","notes":"Largest"},
+      {"type":"Hospital","name":"Hospital Clínica Dr. José Gregorio Hernández","phone":"809-586-1166","notes":"24-hour"},
+      {"type":"Police","name":"National Police","phone":"809-586-2331","notes":"POLITUR 809-222-2026"}
+    ]},
+    {"name":"Samana Peninsula","entries":[
+      {"type":"Hospital","name":"Hospital Dr. Alberto Gautreaux","phone":"N/A","notes":"Samana town"},
+      {"type":"Hospital","name":"International Clinic (Las Terrenas)","phone":"809-240-5554","notes":"For tourists"}
+    ]},
+    {"name":"Barahona/Southwest","entries":[
+      {"type":"Hospital","name":"Hospital Regional Universitario Jaime Mota","phone":"809-524-2478","notes":"Main hospital"},
+      {"type":"Police","name":"National Police","phone":"809-524-4024","notes":"POLITUR limited"}
+    ]},
+    {"name":"Jarabacoa/Central Mountains","entries":[
+      {"type":"Hospital","name":"Hospital Municipal Jarabacoa","phone":"809-574-2222","notes":"Local facility"},
+      {"type":"Rescue","name":"Civil Defense","phone":"849-407-7216","notes":"Rescues"}
+    ]}
+  ]
+}

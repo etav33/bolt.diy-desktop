@@ -1,0 +1,27 @@
+{
+  "places": [
+    {"id":"bavaro","name":"Bavaro Beach","location":"Punta Cana","lat":18.6673,"lng":-68.4017,"category":"beaches","activities":["relax","snorkel","swim"],"description":"Long white sand beach with calm waters"},
+    {"id":"rincon","name":"Playa Rincon","location":"Samana","lat":19.2745,"lng":-69.2319,"category":"beaches","activities":["relax","photography"],"description":"Secluded beach with clear waters and palms"},
+    {"id":"aguilas","name":"Bahia de las Aguilas","location":"Pedernales","lat":17.8428,"lng":-71.6456,"category":"beaches","activities":["snorkel","boat"],"description":"Pristine, remote beach in Jaragua National Park"},
+    {"id":"juanillo","name":"Juanillo Beach","location":"Punta Cana","lat":18.4875,"lng":-68.4058,"category":"beaches","activities":["relax"],"description":"Exclusive beach with soft sand and resorts"},
+    {"id":"sosua","name":"Sosua Beach","location":"Puerto Plata","lat":19.7667,"lng":-70.5167,"category":"beaches","activities":["snorkel","swim"],"description":"Vibrant beach popular for snorkeling"},
+    {"id":"macao","name":"Macao Beach","location":"Punta Cana","lat":18.7667,"lng":-68.4667,"category":"beaches","activities":["surf","photo"],"description":"Untouched beach great for surfing"},
+    {"id":"cayo-levantado","name":"Cayo Levantado","location":"Samana","lat":19.1667,"lng":-69.3333,"category":"beaches","activities":["relax","boat"],"description":"Island beach with clear waters"},
+
+    {"id":"27-charcos","name":"27 Charcos de Damajagua","location":"Puerto Plata","lat":19.6500,"lng":-70.7833,"category":"waterfalls","activities":["canyoning","jumping"],"description":"Series of waterfalls and pools"},
+    {"id":"salto-limon","name":"Salto de Limon","location":"Samana","lat":19.2833,"lng":-69.4167,"category":"waterfalls","activities":["hike","swim"],"description":"Waterfall reached by hike or horseback"},
+    {"id":"rio-chavon","name":"Rio Chavon","location":"La Romana","lat":18.4333,"lng":-68.9667,"category":"rivers","activities":["boat"],"description":"Scenic river popular for boat tours"},
+
+    {"id":"tres-ojos","name":"Los Tres Ojos","location":"Santo Domingo","lat":18.4833,"lng":-69.8500,"category":"caves","activities":["walk","boat"],"description":"Limestone sinkholes with underground lakes"},
+    {"id":"maravillas","name":"Cueva de las Maravillas","location":"San Pedro de Macoris","lat":18.4500,"lng":-69.1500,"category":"caves","activities":["guided"],"description":"Cave with Taino petroglyphs"},
+
+    {"id":"pico-duarte","name":"Pico Duarte","location":"Jarabacoa/Constanza","lat":19.0333,"lng":-70.9833,"category":"mountains","activities":["hike"],"description":"Highest peak in the Caribbean"},
+    {"id":"isabel-torres","name":"Mount Isabel de Torres","location":"Puerto Plata","lat":19.7833,"lng":-70.7000,"category":"mountains","activities":["cable car"],"description":"Mountain with cable car and gardens"},
+
+    {"id":"dunas-bani","name":"Dunas de Bani","location":"Bani","lat":18.2833,"lng":-70.3333,"category":"deserts","activities":["hike"],"description":"Sand dunes up to 35m"},
+    {"id":"enriquillo","name":"Lake Enriquillo","location":"Independencia","lat":18.5000,"lng":-71.3333,"category":"lakes","activities":["wildlife"],"description":"Largest lake in Caribbean"},
+
+    {"id":"zona-colonial","name":"Colonial Zone","location":"Santo Domingo","lat":18.4731,"lng":-69.8864,"category":"historic","activities":["walk","museum"],"description":"UNESCO site with 16th-century buildings"},
+    {"id":"jarabacoa","name":"Jarabacoa","location":"La Vega","lat":19.1167,"lng":-70.6333,"category":"towns","activities":["raft","hike"],"description":"Mountain town for adventure sports"}
+  ]
+}

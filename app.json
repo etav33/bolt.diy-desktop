@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "DR Travel Guide",
+    "slug": "dr-travel-guide",
+    "scheme": "drguide",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "",
+    "splash": { "backgroundColor": "#00B4D8" },
+    "updates": { "fallbackToCacheTimeout": 0 },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": {
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"]
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "We use your location to show nearest hospitals and routes."
+      }
+    },
+    "plugins": ["expo-router"],
+    "extra": { "eas": { "projectId": "00000000-0000-0000-0000-000000000000" } }
+  }
+}
